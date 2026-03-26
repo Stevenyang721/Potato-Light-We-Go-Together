@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>薯光同行 | 龙凤镇红薯产业创业计划书</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+  
+  <!-- Tailwind 配置 -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#D84A43',    // 红薯红
+            secondary: '#4A7C2E',  // 乡村绿
+            accent: '#F59E0B',     // 温暖橙
+            light: '#F9F6F0',      // 米白
+            dark: '#2D3748'        // 文字深灰
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style type="text/tailwindcss">
+    @layer utilities {
+      .content-auto {
+        content-visibility: auto;
+      }
+      .text-shadow {
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      }
+      .card-hover {
+        @apply transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+      }
+      .section-padding {
+        @apply py-16 md:py-24;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-light text-dark antialiased">
+  <!-- 顶部导航 -->
+  <header id="navbar" class="fixed w-full top-0 z-50 shadow-sm transition-all duration-300" 
+          style="background-image: url('navbar-bg.jpg'); 
+                 background-size: cover; 
+                 background-position: center; 
+                 background-repeat: no-repeat;">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <a href="#" class="flex items-center gap-3">
+          <img src="logo.jpg" alt="薯光同行logo" class="h-10 w-auto object-contain">
+          <span class="text-xl md:text-2xl font-bold text-white">薯光同行</span>
+        </a>
+
+<nav class="hidden md:flex gap-8 text-sm font-medium bg-black/50 px-5 py-6 rounded-full">
+  <a href="#overview" class="text-white hover:text-primary hover:scale-110 transition-all duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all after:duration-300 hover:after:w-full">项目概要</a>
+  <a href="#organization" class="text-white hover:text-primary hover:scale-110 transition-all duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all after:duration-300 hover:after:w-full">组织运营</a>
+  <a href="#product" class="text-white hover:text-primary hover:scale-110 transition-all duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all after:duration-300 hover:after:w-full">产品市场</a>
+  <a href="#finance" class="text-white hover:text-primary hover:scale-110 transition-all duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all after:duration-300 hover:after:w-full">财务融资</a>
+  <a href="#risk" class="text-white hover:text-primary hover:scale-110 transition-all duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all after:duration-300 hover:after:w-full">风险政策</a>
+  <a href="#summary" class="text-white hover:text-primary hover:scale-110 transition-all duration-300 relative after:absolute after:bottom-[-4px] after:left-0 after:w-0 after:h-[2px] after:bg-primary after:transition-all after:duration-300 hover:after:w-full">计划总结</a>
+</nav>
+
+<button id="menuBtn" class="md:hidden text-white text-xl hover:rotate-90 transition-transform duration-300">
+  <i class="fa fa-bars"></i>
+</button>
+
+</div>
+</div>
+
+<div id="mobileMenu" class="md:hidden hidden bg-white border-t">
+      <div class="container mx-auto px-4 py-3 flex flex-col gap-3 text-sm">
+        <a href="#overview" class="py-2 hover:text-primary">项目概要</a>
+        <a href="#organization" class="py-2 hover:text-primary">组织运营</a>
+        <a href="#product" class="py-2 hover:text-primary">产品市场</a>
+        <a href="#finance" class="py-2 hover:text-primary">财务融资</a>
+        <a href="#risk" class="py-2 hover:text-primary">风险政策</a>
+        <a href="#summary" class="py-2 hover:text-primary">计划总结</a>
+      </div></div>
+  </header>
+
+ <!-- 英雄区 -->
+<section class="pt-24 md:pt-32 pb-16 relative overflow-hidden">
+  <div class="absolute inset-0 z-0">
+    <img src="hero-bg.jpg" class="w-full h-full object-cover">
+  </div>
+
+  <div class="absolute inset-0 z-[1]">
+    <div class="h-full w-full max-w-5xl mx-auto bg-white/80 rounded-2xl"></div>
+  </div>
+
+  <div class="container mx-auto px-4 md:px-6 text-center relative z-[2]">
+    <h1 class="text-[clamp(2rem,5vw,3.5rem)] font-bold text-dark mb-4 text-shadow">
+      薯光同行 <span class="text-primary">农民专业合作社</span>
+    </h1>
+    <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+      重庆市合川区龙凤镇特色红薯产业 | 品牌化与数字化发展创业计划书
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 mb-10">
+      <span class="px-4 py-2 bg-primary/10 text-primary rounded-full text-sm font-medium">
+        <i class="fa fa-map-marker mr-1"></i> 重庆 · 合川 · 龙凤镇
+      </span>
+      <span class="px-4 py-2 bg-secondary/10 text-secondary rounded-full text-sm font-medium">
+        <i class="fa fa-leaf mr-1"></i> 乡村振兴重点项目
+      </span>
+      <span class="px-4 py-2 bg-accent/10 text-accent rounded-full text-sm font-medium">
+        <i class="fa fa-star mr-1"></i> 龙凤红苕 · 特色品牌
+      </span>
+    </div>
+    <div class="w-full max-w-4xl mx-auto rounded-xl overflow-hidden shadow-lg">
+      <img src="base.jpg" alt="红薯种植基地" class="w-full h-auto object-cover">
+    </div>
+  </div>
+</section>
+
+<div class="grid md:grid-cols-4 gap-6 mb-12">
+  <div class="flex justify-start items-center">
+    <img src="mascot.jpg" alt="甜甜薯形象" class="w-full h-auto rounded-xl shadow-md">
+  </div>
+
+  <div class="bg-light p-6 rounded-xl shadow card-hover">
+    <div class="text-3xl text-primary mb-4"><i class="fa fa-target"></i></div>
+    <h3 class="text-xl font-bold mb-3">背景与目标</h3>
+    <p class="text-gray-600">依托国家乡村振兴战略，聚焦龙凤镇红薯产业痛点，精准破解优质不优价、销路窄、链条短难题，全力打造区域公共品牌 “龙凤红苕”。推行标准化绿色种植，建立全程质量追溯体系，统一品种、分级与包装，夯实品质根基；拓展鲜薯错峰储藏、红薯粉条、薯泥、休闲零食等深加工品类，显著提升产品附加值。搭建电商直播、农超对接、文旅体验等多元渠道，强化品牌宣传与市场运营，增强议价能力。完善合作社联农带农机制，实行保底收购、按股分红，推动小农户融入产业价值链，切实拓宽增收渠道，以品牌化、产业化助力乡村产业兴旺，让优质红薯真正实现优价，带动村民稳定增收、共同致富。</p>
+  </div>
+  
+  <div class="bg-light p-6 rounded-xl shadow card-hover">
+    <div class="text-3xl text-secondary mb-4"><i class="fa fa-trophy"></i></div>
+    <h3 class="text-xl font-bold mb-3">核心优势</h3>
+    <p class="text-gray-600">龙凤镇种植红薯拥有得天独厚的自然禀赋，境内昼夜温差大、日照时间充足，加之疏松透气的沙质土壤，为红薯生长提供了优良条件，有效促进干物质与糖分积累，所产红薯糖度高达7.69%，口感香甜软糯，风味浓郁。同时富含β-胡萝卜素等营养成分，色泽鲜亮、营养均衡，兼具食用价值与健康属性。主推优质品种“庆渝薯6号”长势稳健，丰产性突出，平均亩产可达2800公斤，产量稳定可靠。该品种薯型规整、大小均匀，商品薯率高，品相优良，既适合鲜食销售，也便于规模化加工转化，为打造“龙凤红苕”品牌、实现优质优价奠定了坚实的品质与产量基础。</p>
+  </div>
+  
+  <div class="bg-light p-6 rounded-xl shadow card-hover">
+    <div class="text-3xl text-accent mb-4"><i class="fa fa-lightbulb-o"></i></div>
+    <h3 class="text-xl font-bold mb-3">发展愿景</h3>
+    <p class="text-gray-600">未来，项目将全面推行“合作社+基地+农户”一体化运营模式，由合作社牵头统筹生产经营，统一制定种植标准、统一技术指导、统一质量管控、统一品牌包装与市场销售，实现从田间到市场的闭环管理，有效降低农户经营风险，提升整体议价能力。同时积极拥抱数字经济，深度结合短视频、直播带货、线上商城等新媒体电商渠道，拓宽销售半径，提升“龙凤红苕”品牌知名度与市场影响力。通过产业标准化、运营规范化、营销数字化的实践，不断总结经验、优化模式，探索形成一套可复制、可推广的农产品品牌化发展路径，为全镇乃至周边地区特色农业提质增效、农民持续增收、乡村产业振兴提供可借鉴的样板。</p>
+  </div>
+</div>
+
+  <!-- 二、组织与运营架构 -->
+  <section id="organization" class="section-padding bg-gray-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="mb-12 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">组织与运营架构</h2>
+          <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="mb-12">
+          <h3 class="text-2xl font-bold mb-6 text-center">治理结构</h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-xl shadow text-center card-hover">
+              <div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fa fa-users text-2xl text-primary"></i>
+              </div>
+              <h4 class="font-bold text-lg mb-2">社员大会</h4>
+              <p class="text-gray-600 text-sm">最高权力机构，民主决策</p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-xl shadow text-center card-hover">
+              <div class="w-16 h-16 bg-secondary/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fa fa-cogs text-2xl text-secondary"></i>
+              </div>
+              <h4 class="font-bold text-lg mb-2">理事会</h4>
+              <p class="text-gray-600 text-sm">执行决策，日常运营管理</p>
+            </div>
+            
+            <div class="bg-white p-6 rounded-xl shadow text-center card-hover">
+              <div class="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="fa fa-eye text-2xl text-accent"></i>
+              </div>
+              <h4 class="font-bold text-lg mb-2">监事会</h4>
+              <p class="text-gray-600 text-sm">独立监督，规范运营</p>
+            </div>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-2xl font-bold mb-6 text-center">部门分工</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+            <div class="bg-white p-5 rounded-lg shadow flex gap-4 card-hover">
+              <div class="text-primary text-2xl mt-1"><i class="fa fa-shopping-bag"></i></div>
+              <div>
+                <h4 class="font-bold mb-1">市场运营部</h4>
+                <p class="text-sm text-gray-600">品牌建设、新媒体营销、电商销售、客户维护</p>
+              </div>
+            </div>
+            
+            <div class="bg-white p-5 rounded-lg shadow flex gap-4 card-hover">
+              <div class="text-secondary text-2xl mt-1"><i class="fa fa-leaf"></i></div>
+              <div>
+                <h4 class="font-bold mb-1">生产品控部</h4>
+                <p class="text-sm text-gray-600">标准化种植、技术指导、质量检测、产品溯源</p>
+              </div>
+            </div>
+            
+            <div class="bg-white p-5 rounded-lg shadow flex gap-4 card-hover">
+              <div class="text-accent text-2xl mt-1"><i class="fa fa-truck"></i></div>
+              <div>
+                <h4 class="font-bold mb-1">物流部</h4>
+                <p class="text-sm text-gray-600">仓储管理、包装分拣、冷链配送、物流优化</p>
+              </div>
+            </div>
+            
+            <div class="bg-white p-5 rounded-lg shadow flex gap-4 card-hover">
+              <div class="text-gray-600 text-2xl mt-1"><i class="fa fa-building"></i></div>
+              <div>
+                <h4 class="font-bold mb-1">办公室</h4>
+                <p class="text-sm text-gray-600">财务管理、人力资源、行政事务、档案管理</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三、产品与市场策略 -->
+  <section id="product" class="section-padding bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="mb-12 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">产品与市场策略</h2>
+          <div class="w-20 h-1 bg-accent mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="mb-12">
+          <h3 class="text-2xl font-bold mb-6 text-center">产品体系</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            <div class="bg-light rounded-xl overflow-hidden shadow card-hover">
+              <img src="product-fresh.jpg" alt="鲜食红薯" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h4 class="font-bold mb-1">鲜食红薯</h4>
+                <p class="text-xs text-gray-500 mb-2">特级 / 优级 / 标准品</p>
+                <p class="text-sm text-gray-600">高品质新鲜红薯，分级销售</p>
+              </div>
+            </div>
+            
+            <div class="bg-light rounded-xl overflow-hidden shadow card-hover">
+              <img src="product-gift.jpg" alt="文化礼盒" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h4 class="font-bold mb-1">文化礼盒</h4>
+                <p class="text-xs text-gray-500 mb-2">礼品装 / 定制装</p>
+                <p class="text-sm text-gray-600">高端礼品，地域文化特色</p>
+              </div>
+            </div>
+            
+            <div class="bg-light rounded-xl overflow-hidden shadow card-hover">
+              <img src="product-process.jpg" alt="深加工产品" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h4 class="font-bold mb-1">深加工产品</h4>
+                <p class="text-xs text-gray-500 mb-2">红薯干 / 红薯粉 / 薯泥</p>
+                <p class="text-sm text-gray-600">延长产业链，提升附加值</p>
+              </div>
+            </div>
+            
+            <div class="bg-light rounded-xl overflow-hidden shadow card-hover">
+              <img src="product-service.jpg" alt="农技服务" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h4 class="font-bold mb-1">农技服务</h4>
+                <p class="text-xs text-gray-500 mb-2">技术指导 / 种苗供应</p>
+                <p class="text-sm text-gray-600">标准化种植技术输出</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-2xl font-bold mb-4">定价策略</h3>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-start gap-2">
+                <i class="fa fa-check-circle text-primary mt-1"></i>
+                <span>分层定价：特级礼盒 10-12元/公斤</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa fa-check-circle text-primary mt-1"></i>
+                <span>结合成本、需求弹性与市场竞争动态调整</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa fa-check-circle text-primary mt-1"></i>
+                <span>季节性价格优化，提升收益</span>
+              </li>
+            </ul>
+          </div>
+          
+          <div>
+            <h3 class="text-2xl font-bold mb-4">市场与营销</h3>
+            <ul class="space-y-3 text-gray-700">
+              <li class="flex items-start gap-2">
+                <i class="fa fa-check-circle text-secondary mt-1"></i>
+                <span>目标用户：健康家庭、礼品采购者、都市青年</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa fa-check-circle text-secondary mt-1"></i>
+                <span>渠道：抖音、小红书、直播电商、私域社群</span>
+              </li>
+              <li class="flex items-start gap-2">
+                <i class="fa fa-check-circle text-secondary mt-1"></i>
+                <span>核心：产地故事 + 健康价值 + 品牌情感</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 四、财务与融资规划 -->
+  <section id="finance" class="section-padding bg-gray-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="mb-12 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">财务与融资规划</h2>
+          <div class="w-20 h-1 bg-primary mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-10 mb-12">
+          <div>
+            <h3 class="text-2xl font-bold mb-5">成本结构</h3>
+            <div class="h-64 bg-white p-4 rounded-xl shadow">
+              <canvas id="costChart"></canvas>
+            </div>
+          </div>
+          
+          <div>
+            <h3 class="text-2xl font-bold mb-5">盈利预测</h3>
+            <div class="h-64 bg-white p-4 rounded-xl shadow">
+              <canvas id="profitChart"></canvas>
+            </div>
+          </div>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-xl shadow card-hover">
+            <h4 class="font-bold text-lg mb-3">初期投资</h4>
+            <p class="text-3xl font-bold text-primary mb-2">75万元</p>
+            <p class="text-sm text-gray-600">用于基地建设、设备采购、品牌营销</p>
+          </div>
+          
+          <div class="bg-white p-6 rounded-xl shadow card-hover">
+            <h4 class="font-bold text-lg mb-3">三年目标</h4>
+            <p class="text-3xl font-bold text-secondary mb-2">300万元</p>
+            <p class="text-sm text-gray-600">第三年销售额，净利润率28.3%</p>
+          </div>
+          
+          <div class="bg-white p-6 rounded-xl shadow card-hover">
+            <h4 class="font-bold mb-3">利润分配</h4>
+            <ul class="text-sm space-y-1 text-gray-600">
+              <li>30% 再投资发展</li>
+              <li>40% 返还农户</li>
+              <li>30% 股东分红</li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="mt-10 bg-white p-6 rounded-xl border-l-4 border-accent shadow">
+          <h3 class="text-xl font-bold mb-2">融资与退出机制</h3>
+          <p class="text-gray-600 mb-2"><strong>融资渠道：</strong>政策性资金、股权融资、银行低息贷款</p>
+          <p class="text-gray-600"><strong>退出路径：</strong>股权回购、战略并购、未来长期上市计划</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 五、风险与政策支持 -->
+  <section id="risk" class="section-padding bg-white">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-4xl mx-auto">
+        <div class="mb-12 text-center">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">风险与政策支持</h2>
+          <div class="w-20 h-1 bg-secondary mx-auto rounded-full"></div>
+        </div>
+        
+        <div class="mb-12">
+          <h3 class="text-2xl font-bold mb-6 text-center">风险管控体系</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="bg-light p-5 rounded-lg shadow card-hover">
+              <div class="flex gap-4">
+                <div class="text-primary text-2xl mt-1"><i class="fa fa-cloud"></i></div>
+                <div>
+                  <h4 class="font-bold mb-1">自然气候风险</h4>
+                  <p class="text-sm text-gray-600">农业保险+科技防灾，降低自然灾害损失</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-light p-5 rounded-lg shadow card-hover">
+              <div class="flex gap-4">
+                <div class="text-accent text-2xl mt-1"><i class="fa fa-line-chart"></i></div>
+                <div>
+                  <h4 class="font-bold mb-1">市场波动风险</h4>
+                  <p class="text-sm text-gray-600">产品差异化+订单农业，稳定销售渠道</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-light p-5 rounded-lg shadow card-hover">
+              <div class="flex gap-4">
+                <div class="text-secondary text-2xl mt-1"><i class="fa fa-shield"></i></div>
+                <div>
+                  <h4 class="font-bold mb-1">质量品控风险</h4>
+                  <p class="text-sm text-gray-600">全流程溯源体系+标准化生产，保障品质</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-light p-5 rounded-lg shadow card-hover">
+              <div class="flex gap-4">
+                <div class="text-gray-600 text-2xl mt-1"><i class="fa fa-money"></i></div>
+                <div>
+                  <h4 class="font-bold mb-1">财务风险</h4>
+                  <p class="text-sm text-gray-600">严格现金流管理+成本控制，稳健运营</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="bg-secondary/5 p-6 md:p-8 rounded-xl border-l-4 border-secondary">
+          <h3 class="text-xl font-bold mb-3">国家政策支持</h3>
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-start gap-2">
+              <i class="fa fa-check-square-o text-secondary mt-1"></i>
+              <span>契合《乡村振兴促进法》，享受政策红利</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa fa-check-square-o text-secondary mt-1"></i>
+              <span>税收减免：合作社农产品增值税免征</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa fa-check-square-o text-secondary mt-1"></i>
+              <span>金融支持：低息贷款、贴息政策、融资担保</span>
+            </li>
+            <li class="flex items-start gap-2">
+              <i class="fa fa-check-square-o text-secondary mt-1"></i>
+              <span>物流保障：农产品绿色通道，降低流通成本</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 总结 -->
+  <section id="summary" class="py-16 bg-gradient-to-br from-primary/10 to-secondary/10">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="text-3xl md:text-4xl font-bold mb-6">创业计划书总结</h2>
+        <div class="bg-white/80 backdrop-blur-sm p-6 md:p-8 rounded-xl shadow-lg">
+          <p class="text-lg text-gray-700 leading-relaxed mb-4">
+            本计划书系统性规划了从生产到销售的全链条运营，以品牌化、数字化为核心方向，实现政策、产业、市场协同发展。
+          </p>
+          <p class="text-lg text-gray-700 leading-relaxed mb-4">
+            通过“合作社+基地+农户”模式，真正带动农民增收、产业增效、区域增值，实现经济效益与社会效益的双重提升，为乡村振兴提供可复制、可推广的实践路径。
+          </p>
+          <div class="inline-block mt-4 px-6 py-3 bg-primary text-white rounded-full font-medium">
+            薯光同行 · 助力乡村振兴
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="bg-dark text-white py-10">
+    <div class="container mx-auto px-4 text-center">
+      <h2 class="text-xl font-bold mb-2">薯光同行 农民专业合作社</h2>
+      <p class="text-gray-400 text-sm mb-4">重庆市合川区龙凤镇特色红薯产业品牌化与数字化发展项目</p>
+      <div class="text-gray-300 text-sm mb-3 space-y-1">
+        <p><i class="fa fa-user mr-2"></i>负责人：隆明东</p>
+        <p><i class="fa fa-phone mr-2"></i>联系电话：187-16477821</p>
+        <p><i class="fa fa-envelope mr-2"></i>邮箱：3549232341@qq.com</p>
+        <p><i class="fa fa-map-marker mr-2"></i>地址：重庆市合川区龙凤镇</p>
+      </div>
+      <p class="text-gray-500 text-xs">© 2026 薯光同行 版权所有</p>
+    </div>
+  </footer>
+
+  <!-- JS 脚本 -->
+  <script>
+    // 移动端菜单切换
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // 导航栏滚动效果
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        navbar.classList.add('shadow-md');
+        navbar.classList.remove('shadow-sm');
+      } else {
+        navbar.classList.remove('shadow-md');
+        navbar.classList.add('shadow-sm');
+      }
+    });
+
+    // 平滑滚动
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const targetId = this.getAttribute('href');
+        const targetElement = document.querySelector(targetId);
+        if (targetElement) {
+          window.scrollTo({
+            top: targetElement.offsetTop - 80,
+            behavior: 'smooth'
+          });
+          // 关闭移动端菜单
+          mobileMenu.classList.add('hidden');
+        }
+      });
+    });
+
+    // 成本结构图表
+    const costCtx = document.getElementById('costChart').getContext('2d');
+    new Chart(costCtx, {
+      type: 'doughnut',
+      data: {
+        labels: ['红薯收购', '物流包装', '营销费用', '其他成本'],
+        datasets: [{
+          data: [60, 20, 15, 5],
+          backgroundColor: ['#D84A43', '#4A7C2E', '#F59E0B', '#94A3B8']
+        }]
+      },
+      options: {
+        plugins: {
+          legend: { position: 'bottom' }
+        }
+      }
+    });
+
+    // 盈利预测图表
+    const profitCtx = document.getElementById('profitChart').getContext('2d');
+    new Chart(profitCtx, {
+      type: 'bar',
+      data: {
+        labels: ['第1年', '第2年', '第3年'],
+        datasets: [{
+          label: '销售额（万元）',
+          data: [80, 180, 300],
+          backgroundColor: '#4A7C2E'
+        }]
+      },
+      options: {
+        plugins: {
+          legend: { position: 'top' }
+        },
+        scales: {
+          y: { beginAtZero: true }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
